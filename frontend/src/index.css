@@ -430,3 +430,139 @@ body {
     font-size: 10pt;
   }
 }
+
+/* Mobile Header - Hidden by default on desktop */
+.mobile-header {
+  display: none;
+}
+
+/* Responsive Table Container */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+  /* Mobile Header - Visible on mobile */
+  .mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 16px;
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .mobile-header .brand-icon {
+    font-size: 1.5rem;
+  }
+
+  .mobile-header strong {
+    font-size: 1.15rem;
+    color: var(--accent);
+  }
+
+  /* Grid container adapts to stack elements vertically */
+  .app-container {
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Main content area adjusts padding to avoid bottom nav coverage */
+  .main-content {
+    padding: 16px;
+    padding-bottom: 90px; /* space for bottom nav */
+    flex: 1;
+  }
+
+  /* Sidebar becomes a bottom navigation bar */
+  .sidebar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 68px;
+    background-color: var(--bg-card);
+    border-right: none;
+    border-top: 1px solid var(--border);
+    padding: 4px 8px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 0;
+    z-index: 1000;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+  }
+
+  /* Hide Brand and Footer inside the bottom sidebar */
+  .sidebar > .brand,
+  .sidebar > div:last-child {
+    display: none !important;
+  }
+
+  .sidebar nav {
+    width: 100%;
+  }
+
+  .sidebar .nav-links {
+    flex-direction: row !important;
+    justify-content: space-around;
+    width: 100%;
+    gap: 4px;
+  }
+
+  .sidebar .nav-links li {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+
+  .sidebar .nav-item {
+    padding: 6px 8px;
+    font-size: 0.8rem;
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+    border-radius: var(--radius-sm);
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .sidebar .nav-item span {
+    font-size: 1.25rem;
+  }
+
+  /* Stack grid layouts on mobile */
+  .grid-cols-2, .grid-cols-3 {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* Page title layout adjustments */
+  .page-title {
+    font-size: 1.5rem;
+  }
+
+  .page-header {
+    margin-bottom: 20px;
+  }
+
+  /* Responsive table scroll wrapper border/styles */
+  .table-container {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+
+  .table {
+    min-width: 600px; /* ensure minimum width to preserve layout readability while scrolling */
+  }
+}

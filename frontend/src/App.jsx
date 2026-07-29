@@ -9,6 +9,12 @@ export default function App() {
 
   return (
     <div className="app-container">
+      {/* Mobile Header: visible only on mobile via CSS */}
+      <header className="mobile-header no-print">
+        <span className="brand-icon">🥬</span>
+        <strong>食材實重核帳系統</strong>
+      </header>
+
       {/* Sidebar: hidden on print media */}
       <aside className="sidebar no-print">
         <div className="brand">

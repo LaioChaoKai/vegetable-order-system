@@ -163,43 +163,45 @@ export default function AdminDashboard() {
       {/* Right Column: Inventory Table */}
       <div className="card">
         <h3 style={{ marginTop: 0, marginBottom: '20px' }}>📋 常用食材清單</h3>
-        <table className="table">
-          <thead>
-            <tr>
-              <th>食材名稱</th>
-              <th>計價單位</th>
-              <th>預設單價</th>
-              <th style={{ width: '120px', textAlign: 'center' }}>操作</th>
-            </tr>
-          </thead>
-          <tbody>
-            {ingredients.map((ing) => (
-              <tr key={ing.id}>
-                <td style={{ fontWeight: '600' }}>{ing.name}</td>
-                <td><span className="badge badge-picking">{ing.unit}</span></td>
-                <td>${ing.defaultPrice} 元</td>
-                <td>
-                  <div style={{ display: 'flex', gap: '8px', justifyContent: 'center' }}>
-                    <button
-                      className="btn btn-secondary"
-                      style={{ padding: '4px 8px', fontSize: '0.85rem' }}
-                      onClick={() => handleEdit(ing)}
-                    >
-                      編輯
-                    </button>
-                    <button
-                      className="btn btn-danger"
-                      style={{ padding: '4px 8px', fontSize: '0.85rem' }}
-                      onClick={() => handleDelete(ing.id)}
-                    >
-                      刪除
-                    </button>
-                  </div>
-                </td>
+        <div className="table-container">
+          <table className="table">
+            <thead>
+              <tr>
+                <th>食材名稱</th>
+                <th>計價單位</th>
+                <th>預設單價</th>
+                <th style={{ width: '120px', textAlign: 'center' }}>操作</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {ingredients.map((ing) => (
+                <tr key={ing.id}>
+                  <td style={{ fontWeight: '600' }}>{ing.name}</td>
+                  <td><span className="badge badge-picking">{ing.unit}</span></td>
+                  <td>${ing.defaultPrice} 元</td>
+                  <td>
+                    <div style={{ display: 'flex', gap: '8px', justifyContent: 'center' }}>
+                      <button
+                        className="btn btn-secondary"
+                        style={{ padding: '4px 8px', fontSize: '0.85rem' }}
+                        onClick={() => handleEdit(ing)}
+                      >
+                        編輯
+                      </button>
+                      <button
+                        className="btn btn-danger"
+                        style={{ padding: '4px 8px', fontSize: '0.85rem' }}
+                        onClick={() => handleDelete(ing.id)}
+                      >
+                        刪除
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   );

@@ -159,48 +159,50 @@ export default function StaffDashboard() {
                     <div><strong>實重總金額：</strong><span style={{ color: 'var(--accent)', fontWeight: 'bold' }}>${selectedOrder.finalTotal}</span> 元</div>
                   </div>
 
-                  <table className="table">
-                    <thead>
-                      <tr>
-                        <th>食材</th>
-                        <th>需求重量</th>
-                        <th style={{ width: '120px' }}>實際重量 (斤/包/顆)</th>
-                        <th style={{ width: '100px' }}>單價 (元)</th>
-                        <th>小計</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {pickedItems.map((item, index) => (
-                        <tr key={index}>
-                          <td style={{ fontWeight: '600' }}>{item.name}</td>
-                          <td style={{ color: 'var(--text-secondary)' }}>{item.orderedWeight} {item.unit}</td>
-                          <td>
-                            <input
-                              type="number"
-                              step="any"
-                              className="form-control"
-                              style={{ padding: '4px 8px' }}
-                              value={item.actualWeight}
-                              onChange={(e) => handleWeightChange(index, e.target.value)}
-                            />
-                          </td>
-                          <td>
-                            <input
-                              type="number"
-                              step="any"
-                              className="form-control"
-                              style={{ padding: '4px 8px' }}
-                              value={item.unitPrice}
-                              onChange={(e) => handlePriceChange(index, e.target.value)}
-                            />
-                          </td>
-                          <td style={{ fontWeight: '600', color: 'var(--accent)' }}>
-                            ${calculateItemTotal(item)} 元
-                          </td>
+                  <div className="table-container">
+                    <table className="table">
+                      <thead>
+                        <tr>
+                          <th>食材</th>
+                          <th>需求重量</th>
+                          <th style={{ width: '120px' }}>實際重量 (斤/包/顆)</th>
+                          <th style={{ width: '100px' }}>單價 (元)</th>
+                          <th>小計</th>
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
+                      </thead>
+                      <tbody>
+                        {pickedItems.map((item, index) => (
+                          <tr key={index}>
+                            <td style={{ fontWeight: '600' }}>{item.name}</td>
+                            <td style={{ color: 'var(--text-secondary)' }}>{item.orderedWeight} {item.unit}</td>
+                            <td>
+                              <input
+                                type="number"
+                                step="any"
+                                className="form-control"
+                                style={{ padding: '4px 8px' }}
+                                value={item.actualWeight}
+                                onChange={(e) => handleWeightChange(index, e.target.value)}
+                              />
+                            </td>
+                            <td>
+                              <input
+                                type="number"
+                                step="any"
+                                className="form-control"
+                                style={{ padding: '4px 8px' }}
+                                value={item.unitPrice}
+                                onChange={(e) => handlePriceChange(index, e.target.value)}
+                              />
+                            </td>
+                            <td style={{ fontWeight: '600', color: 'var(--accent)' }}>
+                              ${calculateItemTotal(item)} 元
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
 
                   <div style={{ textAlign: 'right', marginTop: '24px', fontSize: '1.25rem', fontWeight: 'bold' }}>
                     計算總金額： <span style={{ color: 'var(--accent)', fontSize: '1.5rem' }}>${calculateGrandTotal()}</span> 元
