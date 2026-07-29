@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "name": "山東大白菜",
+    "unit": "斤",
+    "defaultPrice": 0
+  },
+  {
+    "id": "2",
+    "name": "蘋果",
+    "unit": "顆",
+    "defaultPrice": 0
+  },
+  {
+    "id": "3",
+    "name": "蒜泥 (1斤包)",
+    "unit": "包",
+    "defaultPrice": 0
+  },
+  {
+    "id": "4",
+    "name": "薑泥 (1斤包)",
+    "unit": "包",
+    "defaultPrice": 0
+  },
+  {
+    "id": "5",
+    "name": "蔥",
+    "unit": "斤",
+    "defaultPrice": 0
+  },
+  {
+    "id": "6",
+    "name": "老薑片",
+    "unit": "斤",
+    "defaultPrice": 0
+  },
+  {
+    "id": "7",
+    "name": "大辣椒",
+    "unit": "斤",
+    "defaultPrice": 0
+  },
+  {
+    "id": "8",
+    "name": "大蒜仁",
+    "unit": "斤",
+    "defaultPrice": 0
+  },
+  {
+    "id": "9",
+    "name": "紅蔥頭片",
+    "unit": "斤",
+    "defaultPrice": 0
+  },
+  {
+    "id": "10",
+    "name": "酸菜絲",
+    "unit": "斤",
+    "defaultPrice": 0
+  },
+  {
+    "id": "11",
+    "name": "蒜片",
+    "unit": "斤",
+    "defaultPrice": 0
+  }
+]

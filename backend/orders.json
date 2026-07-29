@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ORD-486310",
+    "customerName": "Q--央廚",
+    "status": "COMPLETED",
+    "createdAt": "2026-07-29T16:10:54.493Z",
+    "items": [
+      {
+        "ingredientId": "1",
+        "name": "山東大白菜",
+        "unit": "斤",
+        "orderedWeight": 220,
+        "actualWeight": 220,
+        "unitPrice": 10,
+        "totalPrice": 2200
+      },
+      {
+        "ingredientId": "2",
+        "name": "蘋果",
+        "unit": "顆",
+        "orderedWeight": 110,
+        "actualWeight": 110,
+        "unitPrice": 5,
+        "totalPrice": 550
+      },
+      {
+        "ingredientId": "5",
+        "name": "蔥",
+        "unit": "斤",
+        "orderedWeight": 8,
+        "actualWeight": 4,
+        "unitPrice": 20,
+        "totalPrice": 80
+      }
+    ],
+    "estimatedTotal": 0,
+    "finalTotal": 2830
+  }
+]
